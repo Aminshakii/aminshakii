@@ -68,7 +68,7 @@ Exploring real-time image processing, object detection, and vision-based applica
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Amin_shakii&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Aminxshakii&show_icons=true&theme=tokyonight&hide_border=true)
 
 
 ---
